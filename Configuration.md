@@ -47,7 +47,7 @@
 
 ---
 
-### ✅ Notes
+### Notes
 
 - Material names must match **Spigot enum names** of your server version (`Material.BEDROCK`, `Material.STONE`, etc.). (may be different depending on the server version)
 - Sounds and effects use **Bukkit enum names** of your server version (`Sound.EXPLODE`, `Effect.EXPLOSION_HUGE`). (may be different depending on the server version)
