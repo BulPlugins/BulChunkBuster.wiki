@@ -1,1 +1,53 @@
-todo
+<img id="Config" src="https://img.shields.io/badge/Configuration-A27BC9?style=for-the-badge" alt="Config" style="pointer-events: none;">
+
+> This is the default configuration for the BlockBuster plugin.  
+> Customize it to adjust the block buster behavior, speed, size, drops, and restrictions.
+
+---
+
+## 🔹 Main Settings
+
+| Option | Type | Default | Description |
+|--------|------|---------|-------------|
+| `block_buster` | `Material` | `BEACON` | The block used as the buster. |
+| `block_buster_name` | `String` | `"name"` | Display name of the block buster. |
+| `block_buster_lore` | `List<String>` | `["line"]` | Lore displayed on the block buster item. |
+| `block_buster_check_all` | `Boolean` | `true` | Whether to check all blocks in the area or only some. |
+
+---
+
+## 🔹 Buster Mechanics
+
+| Option | Default | Description |
+|--------|---------|-------------|
+| `buster_speed` | `1` | Speed at which the buster breaks blocks (in seconds, 1 is the minimum). |
+| `buster_size`  | `4` | Radius of the area the buster affects. |
+| `buster_sound` | `EXPLODE` | Sound played when buster execution. |
+| `buster_effect`  | `EXPLOSION_HUGE` | Particle effect when buster execution. |
+| `destroy_block_after_use`  | `true` | Destroy the placed buster block after placed. |
+| `chance_to_drop_destroyed_block`  | `10.0` | Percent chance the block drops as item (set 0 to disable, max 100). |
+
+---
+
+## 🔹 Blacklists
+
+| Option | Default | Description |
+|--------|---------|-------------|
+| `black_list_materials` | `[bedrock, spawner, chest]` | Blocks that will never be destroyed. |
+| `black_list_worlds` | `[event, exampleNameWorld]` | Worlds where the buster is disabled. |
+
+---
+
+## 🔹 Miscellaneous
+
+| Option | Default | Description |
+|--------|------|---------|-------------|
+| `cooldown_for_each_use` | `10` | Cooldown in seconds before the buster can be used again. |
+| `server_y_min` | `0` | Minimum Y level the buster will affect. |
+
+---
+
+### ✅ Notes
+
+- Material names must match **Spigot enum names** of your server version (`Material.BEDROCK`, `Material.STONE`, etc.). (may be different depending on the server version)
+- Sounds and effects use **Bukkit enum names** of your server version (`Sound.EXPLODE`, `Effect.EXPLOSION_HUGE`). (may be different depending on the server version)
