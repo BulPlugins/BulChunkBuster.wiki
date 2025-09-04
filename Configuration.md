@@ -51,3 +51,4 @@
 
 - Material names must match **Spigot enum names** of your server version (`Material.BEDROCK`, `Material.STONE`, etc.). (may be different depending on the server version)
 - Sounds and effects use **Bukkit enum names** of your server version (`Sound.EXPLODE`, `Effect.EXPLOSION_HUGE`). (may be different depending on the server version)
+- The cooldown exists only to prevent players from intentionally spamming busters. It is not persistent and will reset on server restart or similar events.
