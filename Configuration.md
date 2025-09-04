@@ -21,7 +21,7 @@
 | Option | Default | Description |
 |--------|---------|-------------|
 | `buster_speed` | `1` | Speed at which the buster breaks blocks (in seconds, 1 is the minimum). |
-| `buster_size`  | `4` | Radius of the area the buster affects. |
+| `buster_size`  | `4` | Number of layers the buster will affect. Each layer is a full 16×16 block area in the chunk. |
 | `buster_sound` | `EXPLODE` | Sound played when buster execution. |
 | `buster_effect`  | `EXPLOSION_HUGE` | Particle effect when buster execution. |
 | `destroy_block_after_use`  | `true` | Destroy the placed buster block after placed. |
