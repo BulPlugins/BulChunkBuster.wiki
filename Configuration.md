@@ -41,7 +41,7 @@
 ## 🔹 Miscellaneous
 
 | Option | Default | Description |
-|--------|------|---------|-------------|
+|--------|---------|-------------|
 | `cooldown_for_each_use` | `10` | Cooldown in seconds before the buster can be used again. |
 | `server_y_min` | `0` | Minimum Y level the buster will affect. |
 
