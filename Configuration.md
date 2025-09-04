@@ -10,7 +10,7 @@
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `block_buster` | `Material` | `BEACON` | The block used as the buster. |
-| `block_buster_name` | `String` | `"name"` | Display name of the block buster. |
+| `block_buster_name` | `String` | `"&eBulChunkBuster"` | Display name of the block buster. |
 | `block_buster_lore` | `List<String>` | `["line"]` | Lore displayed on the block buster item. |
 | `block_buster_check_all` | `Boolean` | `true` | If `true`, the buster only activates when the placed block matches the `block_buster` material and name. If `false`, it checks ONLY material. |
 
