@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/BulPlugins/BulChunkBuster/tree/main/workflow/bulchunkbuster_icon.png" width="256">
+    <img src="https://github.com/BulPlugins/BulChunkBuster/blob/main/workflow/bulchunkbuster_icon.png" width="256">
 </p>
 
 <img id="what" src="https://img.shields.io/badge/Presentation-A27BC9?style=for-the-badge" alt="What" style="pointer-events: none;">
