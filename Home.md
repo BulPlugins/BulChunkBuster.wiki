@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./workflow/bulmultiverse_icon.png" width="256">
+    <img src="./workflow/bulchunkbuster_icon.png" width="256">
 </p>
 
 <img id="what" src="https://img.shields.io/badge/Presentation-A27BC9?style=for-the-badge" alt="What" style="pointer-events: none;">
