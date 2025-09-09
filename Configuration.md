@@ -7,12 +7,14 @@
 
 ## 🔹 Main Settings
 
-| Option | Type | Default | Description |
-|--------|------|---------|-------------|
-| `block_buster` | `Material` | `BEACON` | The block used as the buster. |
-| `block_buster_name` | `String` | `"&eBulChunkBuster"` | Display name of the block buster. |
-| `block_buster_lore` | `List<String>` | `["line"]` | Lore displayed on the block buster item. |
-| `block_buster_check_all` | `Boolean` | `true` | If `true`, the buster only activates when the placed block matches the `block_buster` material and name. If `false`, it checks ONLY material. |
+| Option | Default | Description |
+|--------|-------|-------------|
+| `block_buster` | `BEACON` | The block used as the buster. |
+| `block_buster_name` | `"&eBulChunkBuster"` | Display name of the block buster. |
+| `block_buster_lore` | `["line"]` | Lore displayed on the block buster item. |
+| `block_buster_check_all` | `true` | If `true`, the buster only activates when the placed block matches the `block_buster` material and name. If `false`, it checks ONLY material. |
+|`block_buster_sneak_confirmation` | `false` | If `true`, the player must sneak while placing the buster block |
+|`block_buster_chat_confirmation` | `true` | If `true`, the player must confirmation in chat to run the buster block |
 
 ---
 
