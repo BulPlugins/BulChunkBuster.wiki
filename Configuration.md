@@ -46,8 +46,8 @@
 |--------|---------|-------------|
 | `cooldown_for_each_use` | `10` | Cooldown in seconds before the buster can be used again. |
 | `server_y_min` | `0` | Minimum Y level the buster will affect. |
-| `disable_flowing_in_busted_chunk` | `false` | Disable liquid to flow in chunk that was busted |
-| `server_flow_materials` | `[WATER, LAVA, STATIONARY_WATER, STATIONARY_LAVA]` | The material marked as liquid |
+| `disable_flowing_in_busted_chunk` | `false` | Disable liquids from flowing in busted chunk |
+| `server_flow_materials` | `[WATER, LAVA, STATIONARY_WATER, STATIONARY_LAVA]` | List of materials considered as liquids |
 
 ---
 
